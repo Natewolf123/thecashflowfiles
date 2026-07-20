@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://thecashflowfiles.com/sitemap.xml
