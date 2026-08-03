@@ -3,14 +3,17 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>The Cash Flow Files | Find What Is Draining Your Business Cash Flow</title>
-  <meta name="description" content="Get a free preliminary Business Cash Flow Score, uncover what is draining your cash, and explore smarter funding, restructuring, and credit options.">
+  <title>The Cash Flow Files | Free Business Cash Flow Score</title>
+  <meta name="description" content="Discover what may be squeezing your business cash flow. Take the free Cash Flow Score and identify pressure from debt payments, payroll, inventory, receivables, and cash timing.">
   <meta name="robots" content="index,follow">
   <link rel="canonical" href="https://thecashflowfiles.com/">
-  <meta property="og:title" content="The Cash Flow Files">
-  <meta property="og:description" content="Revenue does not equal cash flow. Find out what is draining yours.">
+  <meta property="og:title" content="The Cash Flow Files | Free Business Cash Flow Score">
+  <meta property="og:description" content="Discover what may be squeezing your business cash flow. Take the free Cash Flow Score and identify pressure from debt payments, payroll, inventory, receivables, and cash timing.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://thecashflowfiles.com/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="The Cash Flow Files | Free Business Cash Flow Score">
+  <meta name="twitter:description" content="Discover what may be squeezing your business cash flow. Take the free Cash Flow Score and identify pressure from debt payments, payroll, inventory, receivables, and cash timing.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
@@ -21,9 +24,16 @@
     "@type":"Organization",
     "name":"The Cash Flow Files",
     "url":"https://thecashflowfiles.com",
-    "description":"Business cash flow education, analysis, and funding strategy."
+    "description":"Business cash flow education, diagnostic assessment, and financial health strategy."
   }
   </script>
+  <!--
+    Analytics placeholders (Phase 12): no tracking is installed yet.
+    Insert real snippets/IDs here when accounts are created — do not insert placeholder IDs.
+    - Google Analytics (GA4): add gtag.js loader + config with G-XXXXXXX measurement ID
+    - Meta Pixel: add fbevents.js init snippet with Pixel ID
+    - TikTok Pixel: add TikTok Pixel Code snippet with Pixel ID
+  -->
 </head>
 <body>
   <header class="site-header">
@@ -31,28 +41,33 @@
       <span class="brand-mark">CF</span>
       <span><strong>THE CASH FLOW</strong><em>FILES</em></span>
     </a>
-    <nav>
-      <a href="#score">Cash Flow Score</a>
-      <a href="#solutions">Solutions</a>
-      <a href="#learn">Learn</a>
-      <a class="nav-cta" href="#score">Check My Cash Flow</a>
+    <nav id="siteNav">
+      <a href="#top">Home</a>
+      <a href="#how">How It Works</a>
+      <a href="https://score.thecashflowfiles.com" target="_blank" rel="noopener noreferrer">Cash Flow Score</a>
+      <a href="#learn">Resources</a>
+      <a class="nav-cta" href="book.html">Book a Review</a>
     </nav>
+    <button id="navToggle" class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="siteNav">
+      <span></span><span></span><span></span>
+    </button>
   </header>
 
   <main id="top">
     <section class="hero">
       <div class="hero-copy">
         <p class="eyebrow">REVENUE DOES NOT EQUAL CASH FLOW</p>
-        <h1>Your business can be growing—and still be running out of cash.</h1>
-        <p class="hero-sub">Find out what is draining your cash flow, how much pressure your debt payments are creating, and which options may actually improve the business.</p>
+        <h1>Your Sales Are Up. So Where Is the Cash Going?</h1>
+        <p class="hero-sub">Take a free assessment to uncover possible pressure from debt payments, payroll, inventory, slow collections, and the timing of money moving through your business.</p>
         <div class="hero-actions">
-          <a class="btn primary" href="#score">Get My Free Cash Flow Score</a>
-          <a class="btn secondary" href="#how">See How It Works</a>
+          <a class="btn primary" href="https://score.thecashflowfiles.com" target="_blank" rel="noopener noreferrer">Get My Free Cash Flow Score</a>
+          <a class="btn secondary" href="book.html">Book a Free Cash Flow Review</a>
         </div>
         <div class="trust-row">
-          <span>✓ Free preliminary review</span>
+          <span>✓ Free</span>
+          <span>✓ Only a few minutes</span>
+          <span>✓ No credit pull</span>
           <span>✓ No obligation</span>
-          <span>✓ Built for business owners</span>
         </div>
       </div>
       <div class="hero-card" aria-label="Cash flow snapshot example">
@@ -61,13 +76,23 @@
         <div class="snapshot-row"><span>Debt payment burden</span><strong>High</strong></div>
         <div class="snapshot-row"><span>Estimated monthly pressure</span><strong>$18,900</strong></div>
         <div class="snapshot-row"><span>Potential next step</span><strong>Review options</strong></div>
-        <p>Preliminary example only. Your score is calculated from your actual numbers.</p>
+        <p>Preliminary example only. Your score is calculated from your actual numbers in the Cash Flow Score assessment.</p>
       </div>
     </section>
 
-    <section class="problem-strip">
-      <p>Daily payments. Weekly withdrawals. Stacked positions. Seasonal dips. Payroll pressure. Tax debt. High utilization.</p>
-      <strong>Cash-flow problems rarely come from just one place.</strong>
+    <section class="section recognition">
+      <div class="section-heading">
+        <p class="eyebrow">SOUND FAMILIAR?</p>
+        <h2>Does Any of This Sound Familiar?</h2>
+      </div>
+      <ul class="recognition-list">
+        <li>Sales are growing, but the bank balance is not</li>
+        <li>Payroll keeps getting harder</li>
+        <li>Cash is tied up in inventory</li>
+        <li>Customers pay after bills are due</li>
+        <li>Debt payments drain deposits</li>
+        <li>You keep wondering where the money went</li>
+      </ul>
     </section>
 
     <section id="how" class="section how">
@@ -77,9 +102,11 @@
         <p>Most business owners are offered another product before anyone studies the full cash-flow picture. We start with the numbers.</p>
       </div>
       <div class="steps">
-        <article><span>01</span><h3>Enter the basics</h3><p>Tell us about deposits, debt payments, balances, time in business, and your current challenge.</p></article>
-        <article><span>02</span><h3>See your score</h3><p>Get a preliminary score showing whether your cash flow appears healthy, strained, or critical.</p></article>
-        <article><span>03</span><h3>Review real options</h3><p>Explore restructuring, longer-term capital, credit improvement, or other strategies based on the complete picture.</p></article>
+        <article><span>01</span><h3>Answer a few questions</h3><p>Tell us about deposits, debt payments, balances, time in business, and your current challenge.</p></article>
+        <article><span>02</span><h3>Receive a preliminary score</h3><p>Get a preliminary Cash Flow Score showing whether your cash flow appears healthy, strained, or critical.</p></article>
+        <article><span>03</span><h3>Identify likely pressure points</h3><p>See which areas — debt, payroll, inventory, receivables, or timing — may be creating the most strain.</p></article>
+        <article><span>04</span><h3>Optionally verify with documents</h3><p>Submit recent bank statements for a deeper, verified look at what the preliminary score found.</p></article>
+        <article><span>05</span><h3>Review practical next steps</h3><p>Explore restructuring, longer-term capital, credit improvement, or other strategies based on the complete picture.</p></article>
       </div>
     </section>
 
@@ -87,63 +114,34 @@
       <div class="calculator-intro">
         <p class="eyebrow">FREE PRELIMINARY ASSESSMENT</p>
         <h2>What is your Business Cash Flow Score?</h2>
-        <p>This quick estimate focuses on payment burden and operating strength. It is not a credit decision or financing approval.</p>
-        <ul>
-          <li>See how much monthly revenue is committed to debt payments</li>
-          <li>Identify whether multiple positions are creating added strain</li>
-          <li>Get a practical next-step recommendation</li>
-        </ul>
+        <p>The Cash Flow Score is a free, preliminary assessment that helps identify what may be squeezing your business cash flow. It is not a credit decision or financing approval.</p>
+        <a class="btn primary full-btn" href="https://score.thecashflowfiles.com" target="_blank" rel="noopener noreferrer">Get My Free Cash Flow Score</a>
+        <p class="form-note">Free · Only a few minutes · No credit pull · No obligation</p>
       </div>
 
-      <form id="cashFlowForm" class="calculator-card">
-        <div class="field-grid">
-          <label>Average monthly deposits
-            <span class="money-input"><b>$</b><input id="deposits" type="number" min="0" placeholder="100000" required></span>
-          </label>
-          <label>Total daily debt payments
-            <span class="money-input"><b>$</b><input id="dailyPayment" type="number" min="0" placeholder="1200" required></span>
-          </label>
-          <label>Total weekly debt payments
-            <span class="money-input"><b>$</b><input id="weeklyPayment" type="number" min="0" placeholder="0"></span>
-          </label>
-          <label>Approximate remaining debt balance
-            <span class="money-input"><b>$</b><input id="balance" type="number" min="0" placeholder="150000"></span>
-          </label>
-          <label>Number of current financing positions
-            <select id="positions">
-              <option value="0">None</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4+</option>
-            </select>
-          </label>
-          <label>Approximate personal credit range
-            <select id="credit">
-              <option value="760">760+</option><option value="720">720–759</option><option value="680" selected>680–719</option><option value="640">640–679</option><option value="600">600–639</option><option value="560">Below 600</option>
-            </select>
-          </label>
-        </div>
-        <label class="full">What is putting the most pressure on the business?
-          <select id="challenge">
-            <option>Daily or weekly debt payments</option>
-            <option>Not enough working capital</option>
-            <option>Seasonal or inconsistent revenue</option>
-            <option>Payroll, taxes, or vendor pressure</option>
-            <option>Credit is limiting better options</option>
-            <option>Not sure—need a full review</option>
-          </select>
-        </label>
-        <button class="btn primary full-btn" type="submit">Calculate My Score</button>
-        <p class="form-note">Your information stays in your browser in this version and is not transmitted.</p>
-      </form>
-
-      <div id="result" class="result-card" hidden>
-        <div><p class="eyebrow">YOUR PRELIMINARY SCORE</p><h2 id="scoreNumber">--</h2><span id="scoreBand" class="band">--</span></div>
-        <div class="result-copy"><h3 id="resultTitle"></h3><p id="resultText"></p><p><strong>Estimated monthly debt pressure:</strong> <span id="monthlyPressure"></span></p><a class="btn primary" href="#contact">Request a Priority Review</a></div>
+      <div class="evaluates-card">
+        <p class="mini-label">WHAT THE ASSESSMENT EVALUATES</p>
+        <ul class="evaluates-list">
+          <li>Timing of cash coming in and going out</li>
+          <li>Debt-payment burden</li>
+          <li>Payroll and operating pressure</li>
+          <li>Receivables</li>
+          <li>Inventory</li>
+          <li>Seasonality</li>
+          <li>Available liquidity</li>
+          <li>Financing obligations</li>
+        </ul>
       </div>
     </section>
 
     <section id="solutions" class="section solutions">
-      <div class="section-heading"><p class="eyebrow">NOT JUST ANOTHER ADVANCE</p><h2>The right solution depends on what the numbers show.</h2></div>
+      <div class="section-heading">
+        <p class="eyebrow">NOT JUST ANOTHER ADVANCE</p>
+        <h2>The right solution depends on what the numbers show.</h2>
+        <p>Once the diagnosis is clear, next steps may involve business debt and payment pressure — which can include merchant cash advances, term loans, lines of credit, equipment financing, credit-card debt, or other recurring obligations. Financing is one possible tool, not the starting point.</p>
+      </div>
       <div class="solution-grid">
-        <article><h3>Cash-Flow Restructuring</h3><p>Review existing daily or weekly obligations and look for ways to reduce immediate payment pressure.</p></article>
+        <article><h3>Cash-Flow Restructuring</h3><p>Review existing debt-payment obligations, whatever the frequency, and look for ways to reduce immediate payment pressure.</p></article>
         <article><h3>Longer-Term Capital</h3><p>Explore SBA, term-loan, line-of-credit, and asset-backed possibilities when the business qualifies.</p></article>
         <article><h3>Credit Optimization</h3><p>Identify utilization, inquiries, reporting issues, and other credit factors that may be blocking stronger options.</p></article>
         <article><h3>Working-Capital Strategy</h3><p>Match the use of funds to realistic repayment capacity instead of solving a shortfall with another shortfall.</p></article>
@@ -154,23 +152,42 @@
       <div class="section-heading"><p class="eyebrow">THE CASH FLOW MINUTE</p><h2>Understand your cash before someone sells you more money.</h2></div>
       <div class="learn-grid">
         <article><span>01</span><h3>Revenue vs. Cash Flow</h3><p>A company can report strong sales while debt service, payroll timing, and receivables leave the bank account empty.</p></article>
-        <article><span>02</span><h3>The Advance Spiral</h3><p>New capital may temporarily fix the account balance while making next month’s cash-flow problem worse.</p></article>
+        <article><span>02</span><h3>The Advance Spiral</h3><p>New capital may temporarily fix the account balance while making next month's cash-flow problem worse.</p></article>
         <article><span>03</span><h3>Financing That Costs Growth</h3><p>When payments consume the money needed for inventory, marketing, hiring, or taxes, financing can begin limiting growth.</p></article>
       </div>
+    </section>
+
+    <section class="section trust">
+      <div class="section-heading">
+        <p class="eyebrow">TRUST AND CLARITY</p>
+        <h2>What to expect from the free assessment.</h2>
+      </div>
+      <ul class="trust-list">
+        <li>No credit pull for the preliminary assessment</li>
+        <li>No obligation</li>
+        <li>Information is used to personalize the assessment</li>
+        <li>Financing is discussed only when appropriate</li>
+        <li>Estimates can be verified later</li>
+      </ul>
+      <p class="disclaimer-text">The preliminary Cash Flow Score is educational and based on information provided by the user. It is not accounting, legal, tax, lending, or investment advice and does not guarantee financing or any particular result.</p>
+    </section>
+
+    <section class="final-cta">
+      <h2>Find My Biggest Cash Flow Pressure</h2>
+      <a class="btn primary" href="https://score.thecashflowfiles.com" target="_blank" rel="noopener noreferrer">Get My Free Cash Flow Score</a>
     </section>
 
     <section id="contact" class="contact-section">
       <div><p class="eyebrow">GET A VERIFIED REVIEW</p><h2>Ready to look at the full cash-flow picture?</h2><p>Submit your recent business bank statements and current financing information for a deeper review. A verified assessment can uncover details that a quick score cannot.</p></div>
       <div class="contact-actions">
-        <a class="btn light" href="mailto:review@thecashflowfiles.com?subject=Cash%20Flow%20Review">Email My Documents</a>
-        <a class="btn outline-light" href="#">Book a 15-Minute Call</a>
-        <small>Replace the booking link and email before publishing.</small>
+        <a class="btn light" href="mailto:thecashflowfiles@gmail.com?subject=Cash%20Flow%20Review">Email My Documents</a>
+        <a class="btn outline-light" href="book.html">Book a Free Cash Flow Review</a>
       </div>
     </section>
 
     <section class="disclaimer section">
       <h3>Important disclosure</h3>
-      <p>The Cash Flow Files provides educational information and preliminary business cash-flow analysis. We are not a bank and do not guarantee financing, approval, savings, credit improvement, or a specific restructuring result. Any financing or service offered is subject to underwriting, documentation, eligibility, fees, and separate terms.</p>
+      <p>The Cash Flow Files provides educational information and a preliminary business cash-flow diagnostic. We are not a bank and do not guarantee financing, approval, savings, credit improvement, or a specific restructuring result. Any financing or service offered is subject to underwriting, documentation, eligibility, fees, and separate terms.</p>
     </section>
   </main>
 

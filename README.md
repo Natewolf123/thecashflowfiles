@@ -12,7 +12,6 @@ Static GitHub Pages website for thecashflowfiles.com.
 7. After DNS validates, enable **Enforce HTTPS**.
 
 ## Before launch
-- Replace `review@thecashflowfiles.com` with the correct working email.
-- Replace the “Book a 15-Minute Call” placeholder with the actual calendar link.
 - Connect a secure form/CRM for document uploads; GitHub Pages itself is static.
 - Have final privacy, terms, licensing, and financing disclosures reviewed for the actual services offered and states served.
+- Insert real analytics IDs (GA4, Meta Pixel, TikTok Pixel) in `index.html` where placeholders are documented, once accounts exist.
